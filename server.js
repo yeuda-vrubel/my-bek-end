@@ -56,7 +56,7 @@ app.use("/products", (req,res,next)=>{
 
 
 
-const products =require("./routes/products-routes")
+const products =require("./routes/products-routes.js")
 app.use("/products", products)
 const admins = require("./routes/admins-routes.js")
 app.use("/admins", admins)
